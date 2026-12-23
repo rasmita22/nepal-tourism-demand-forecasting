@@ -94,3 +94,4 @@ The last 12 months are held out as test data. Two models are compared:
 
 The comparison shows whether the machine-learning model actually improves on the simple baseline. The dashboard's future series is produced by Random Forest, while both test scores remain visible for honest interpretation. This is a reproducible educational workflow, not an official prediction.
 # nepal-tourism-demand-forecasting
+# nepal-tourism-demand-forecasting
